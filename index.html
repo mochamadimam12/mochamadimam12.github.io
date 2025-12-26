@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jalan Nabi - Teka-Teki Agama</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Halaman Masuk Nama -->
+    <div id="halaman-masuk" class="halaman">
+        <h1>SELAMAT DATANG DI JALAN NABI</h1>
+        <p>Masukkan nama Anda untuk memulai:</p>
+        <input type="text" id="nama-pemain" placeholder="Nama Anda..." required>
+        <button onclick="mulaiGame()">Mulai Permainan</button>
+    </div>
+
+    <!-- Halaman Permainan -->
+    <div id="halaman-permainan" class="halaman" style="display: none;">
+        <h2>Teka-Teki Ajaran Dasar Islam</h2>
+        <div id="soal-container">
+            <p id="soal"></p>
+            <div id="pilihan-container"></div>
+        </div>
+        <p id="skor-aktif">Skor: 0</p>
+        <button id="tombol-lanjut" onclick="lanjutSoal()" style="display: none;">Lanjut</button>
+    </div>
+
+    <!-- Halaman Selesai -->
+    <div id="halaman-selesai" class="halaman" style="display: none;">
+        <h1>SELAMAT! ANDA SELESAI</h1>
+        <p id="skor-akhir"></p>
+        <button onclick="simpanSkor()">Simpan Skor</button>
+        <button onclick="ulangGame()">Main Lagi</button>
+        <p id="pesan-simpan"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

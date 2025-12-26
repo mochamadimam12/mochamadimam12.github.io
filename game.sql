@@ -1,0 +1,8 @@
+CREATE DATABASE game_agama;
+USE game_agama;
+CREATE TABLE skor (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama_pemain VARCHAR(50) NOT NULL,
+    skor INT NOT NULL,
+    tanggal DATETIME DEFAULT CURRENT_TIMESTAMP
+);
